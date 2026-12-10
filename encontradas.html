@@ -1,0 +1,104 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="es" lang="es">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mascotas encontradas - Patitas de Amor, centro de adopción ficticio en Penonomé, Coclé." />
+  <title>Mascotas encontradas | Patitas de Amor</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <div class="encabezado">
+    <a class="marca" href="index.html">
+      <img src="imagenes/logo.png" alt="Logotipo de Patitas de Amor" />
+    </a>
+    <div class="navegacion">
+        <a href="index.html">Inicio</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="perdidas.html">Mascotas perdidas</a>
+        <a href="encontradas.html" class="activo">Mascotas encontradas</a>
+        <a href="proceso.html">Proceso de adopción</a>
+        <a href="jornadas.html">Jornadas y actividades</a>
+        <a href="ayuda.html">Cómo ayudar</a>
+        <a href="nosotros.html">Sobre nosotros</a>
+        <a href="contacto.html">Contacto</a>
+    </div>
+  </div>
+  <div class="principal">
+    <div class="cabecera-pagina"><p class="etiqueta">Una oportunidad para volver a casa</p><h1>Mascotas encontradas</h1><p>Si encontraste un perro o gato, ayúdanos a difundir el caso para localizar a su familia.</p></div>
+    <div class="seccion dos-columnas">
+      <div><img class="imagen-seccion" src="imagenes/encontradas.jpg" alt="Gato, imagen de referencia para mascotas encontradas" /><h2>¿Encontraste una mascota?</h2><p>Procura mantenerla segura y comparte los datos básicos del lugar y la fecha en que fue encontrada.</p><ul><li>Describe color, tamaño y especie.</li><li>Indica dónde fue encontrada.</li><li>No publiques datos privados de terceros.</li></ul></div>
+
+<form action="https://formsubmit.co/patitasdeamor.cocle@gmail.com" method="POST" enctype="multipart/form-data">
+  <div class="formulario">
+    <h2>Publicar reporte de mascota encontrada</h2>
+
+    <input type="hidden" name="_subject" value="Nuevo reporte de mascota encontrada - Patitas de Amor">
+    <input type="hidden" name="_captcha" value="false">
+
+    <label for="nombre-encontrada">Nombre de quien reporta</label>
+    <input id="nombre-encontrada" name="nombre" type="text" required />
+
+    <label for="especie-encontrada">Especie</label>
+    <select id="especie-encontrada" name="especie">
+      <option>Perro</option>
+      <option>Gato</option>
+    </select>
+
+    <label for="fecha-encontrada">Fecha</label>
+    <input id="fecha-encontrada" name="fecha" type="text" />
+
+    <label for="lugar-encontrada">Lugar o zona de referencia</label>
+    <input id="lugar-encontrada" name="lugar" type="text" />
+
+    <label for="foto-encontrada">Fotografía (referencia)</label>
+    <input id="foto-encontrada" name="foto" type="file" accept="image/*" />
+
+    <label for="contacto-reporte">Medio de contacto (no se publica)</label>
+    <input id="contacto-reporte" name="contacto" type="text" required />
+
+    <label for="descripcion-encontrada">Descripción</label>
+    <textarea cols="30" id="descripcion-encontrada" name="descripcion" rows="4" required></textarea>
+
+    <button class="boton" type="submit">Enviar reporte</button>
+    <p class="nota">Tu reporte será enviado al equipo de Patitas de Amor.</p>
+  </div>
+</form>
+
+    </div>
+  <div class="seccion">
+<h2>Reportes de ejemplo</h2>
+<div class="rejilla">
+<div class="tarjeta-mascota"><img src="imagenes/perro3.jpg" alt="Perro encontrado" /><div><h3>Perro encontrado</h3><p>Zona: parque central, Penonomé</p><p>Fecha de ejemplo: 1/12/2026</p></div></div>
+<div class="tarjeta-mascota"><img src="imagenes/gato3.jpg" alt="Gato encontrado" /><div><h3>Gato encontrado</h3><p>Zona: cerca del mercado, Penonomé</p><p>Fecha de ejemplo: 1/12/2026</p></div></div>
+</div>
+</div>
+</div>
+  <div class="pie">
+    <div class="pie-contenido">
+      <div>
+        <h2>🐾 Patitas de Amor</h2>
+        <p>Un hogar para cada patita.</p>
+        <p>Proyecto académico ficticio · Penonomé, Coclé</p>
+        <p>Redes: Instagram y Facebook @patitasdeamor</p>
+        <p>Correo: patitasdeamor.cocle@gmail.com</p>
+      </div>
+      <div class="enlaces-pie">
+        <a href="index.html">Inicio</a>
+        <a href="adopta.html">Adopta</a>
+        <a href="perdidas.html">Mascotas perdidas</a>
+        <a href="encontradas.html">Mascotas encontradas</a>
+        <a href="proceso.html">Proceso de adopción</a>
+        <a href="jornadas.html">Jornadas y actividades</a>
+        <a href="ayuda.html">Cómo ayudar</a>
+        <a href="nosotros.html">Sobre nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Patitas de Amor. Proyecto académico.</p>
+  </div>
+  <!-- Número de ejemplo: cambiar por uno autorizado -->
+  <div><a class="whatsapp-flotante" href="https://wa.me/50760000000" title="Escríbenos por WhatsApp">☎</a></div>
+</body>
+</html>
